@@ -59,11 +59,11 @@ if (form) form.addEventListener("submit", e => {
 });
 /* ===== Welcome popup ===== */
 const POPUP = {
-  enabled: false,                 // set to false to switch it off
-  image: "popup.png",
+  enabled: true,                 // set to false to switch it off
+  image: "popup2.png",
   alt: "Admission open at Mind Mile Academy",
   link: "",                      // optional: e.g. "contact.html" makes the image clickable
-  seconds: 5,                    // auto-close time
+  seconds: 6,                    // auto-close time
   onlyHome: true                 // true = show only on the home page
 };
 
