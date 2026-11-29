@@ -35,7 +35,7 @@ document.getElementById("site-footer").outerHTML = `
       <li><i class="bi bi-telephone"></i> <a href="tel:+977${SITE.phone}">${SITE.phone}</a></li>
       <li><i class="bi bi-envelope"></i> <a href="mailto:${SITE.email}">${SITE.email}</a></li></ul></div>
   </div>
-  <p class="copy">&copy; ${new Date().getFullYear()} ${SITE.name} (Mind Mile Institute). All rights reserved.</p>
+  <p class="copy">&copy; ${new Date().getFullYear()} ${SITE.name} Developed By Softmato.com .All rights reserved.</p>
 </div></footer>
 <a class="wa-float" href="${wa('Hello, can i book a demo tuition class ?')}" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="bi bi-whatsapp"></i></a>`;
 
