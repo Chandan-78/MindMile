@@ -21,7 +21,7 @@ document.getElementById("site-header").outerHTML = `
   <button class="burger" aria-label="Open menu" aria-expanded="false"><i class="bi bi-list"></i></button>
   <nav class="menu" aria-label="Main">
     ${pages.map(p=>`<a href="${p[0]}" class="${p[0]===here?'active':''}">${p[1]}</a>`).join("")}
-    <a class="btn" href="${wa('Hello Mind Mile Academy, I want to know about admission.')}" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i> Enquire</a>
+    <a class="btn" href="${wa('Hello, can i book a demo tuition class ?')}" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i> Enquire</a>
   </nav></div></header>`;
 
 document.getElementById("site-footer").outerHTML = `
@@ -37,7 +37,7 @@ document.getElementById("site-footer").outerHTML = `
   </div>
   <p class="copy">&copy; ${new Date().getFullYear()} ${SITE.name} (Mind Mile Institute). All rights reserved.</p>
 </div></footer>
-<a class="wa-float" href="${wa('Hello Mind Mile Academy, I need information.')}" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="bi bi-whatsapp"></i></a>`;
+<a class="wa-float" href="${wa('Hello, can i book a demo tuition class ?')}" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="bi bi-whatsapp"></i></a>`;
 
 // Mobile menu
 const burger = document.querySelector(".burger"), menu = document.querySelector(".menu");
