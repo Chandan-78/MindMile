@@ -1,6 +1,4 @@
-/* ============ MIND MILE ACADEMY — MAIN SCRIPT ============
-   1) Edit SITE below to change phone, name, address everywhere.
-   2) Header & footer are written once here and appear on every page. */
+
 const SITE = {
   name: "Mind Mile Academy",
   tagline: "Guiding future engineers and doctors",
