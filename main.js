@@ -3,7 +3,7 @@ const SITE = {
   name: "Mind Mile Academy",
   tagline: "Guiding future engineers and doctors",
   phone: "9763579140",
-  whatsapp: "9779763579140",   // country code 977 + number, no + or spaces
+  whatsapp: "9779869558923",   // country code 977 + number, no + or spaces
   address: "Dillibazar, Height Marg, Kathmandu",
   landmark: "Near Ganesh Mandir / Trinity College",
   email: "Mindmileinstitute456@gmail.com" // TODO: replace with your real email
