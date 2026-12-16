@@ -58,7 +58,7 @@ if (form) form.addEventListener("submit", e => {
 /* ===== Welcome popup ===== */
 const POPUP = {
   enabled: true,                 // set to false to switch it off
-  image: "popup3.png",
+  image: "popup3.jpg",
   alt: "Admission open at Mind Mile Academy",
   link: "",                      // optional: e.g. "contact.html" makes the image clickable
   seconds: 6,                    // auto-close time
