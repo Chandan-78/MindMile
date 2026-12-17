@@ -11,8 +11,8 @@ const NOTICES = [
 ];
 
 const RESULTS = [
-  { date: "2026-12-06", title: "Unit Test I", exam: "NEB", link: "Dec06.pdf" },
-  { date: "2026-12-13", title: "Unit Test II", exam: "NEB", link: "dec13.pdf" }
+  { date: "2026-12-06", title: "Weekly Test I", exam: "NEB", link: "Dec06.pdf" },
+  { date: "2026-12-13", title: "Weekly Test II", exam: "NEB", link: "dec13.pdf" }
    /*{ date: "2026-12-20", title: "Coming..", exam: "NEB", link: " " }*/
    /*{ date: "2026-12-27", title: "Coming..", exam: "NEB", link: " " }*/
   
