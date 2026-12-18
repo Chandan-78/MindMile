@@ -8,6 +8,7 @@
 
 const NOTICES = [
   { date: "2026-11-15", title: "Class Resume", text: "Class resumes from Sunday", link: " " },
+   { date: "2026-12-18", title: "Weekly Test Notice", text: "Math:Solution of triangle Physics: First Law of Thermodynamics" }
 ];
 
 const RESULTS = [
